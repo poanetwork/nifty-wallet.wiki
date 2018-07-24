@@ -1,1 +1,1 @@
-Welcome to the metamask-extension wiki!
+Welcome to the metamask-extension wiki! Terms of Use, Privacy and Attributions are in progress. To proceed please press the Accept button on the Nifty Wallet, otherwise policies will be updated very soon.
