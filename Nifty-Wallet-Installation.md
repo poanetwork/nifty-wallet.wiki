@@ -4,13 +4,13 @@ In addition, it blocks malicious sites and keeps wallet keys secure within the a
 
 # Installation & Configuration
 
-1. **Install the plugin for [Google Chrome](https://chrome.google.com/webstore/detail/nifty-wallet/jbdaocneiiinmjbjlgalhcelgbejmnid) ** 
+1. **Install the plugin for [Google Chrome](https://chrome.google.com/webstore/detail/nifty-wallet/jbdaocneiiinmjbjlgalhcelgbejmnid)**   
 Compatible with Google Chrome v59.0.3071.115 or later.
 
 2. **Click on the purple app icon in your browser to open the application.**
 
 
-3. **Setup your Nifty Wallet account.  **
+3. **Setup your Nifty Wallet account.**   
 _Note: if you already have Nifty Wallet setup, skip to step #4._
 
    1. The first time you open the program you will see a link to the Terms of Service. Read and click the Accept button to continue.
