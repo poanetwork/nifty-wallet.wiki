@@ -1,1 +1,1 @@
-Welcome to the Nifty Wallet wiki! Terms of Use, Privacy and Attributions are in progress. To proceed please press the Accept button on the Nifty Wallet, otherwise check back soon for updated policies.
+Welcome to the Nifty Wallet wiki! Please read the Terms of Service before using the extension. 
