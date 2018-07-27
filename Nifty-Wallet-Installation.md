@@ -19,7 +19,7 @@ _**Note:** If you have already a Nifty Wallet account you can import it by click
    3. Save the 12 word backup phrase somewhere safe.  
 You now have a brand new Ethereum wallet created for you called Account 1!
 
-* **To Change the Account Name:** Hover over Account 1 and you will see an edit link. Click this link, change the name, and click the save button.
+* **To change the account name:** Hover over Account 1 and you will see an edit link. Click this link, change the name, and click the save button.
 * **To interact with your wallet:** Click on the 3 dots to the right of the account name to copy the full address, check transactions on POA Explorer, and more.
 
 4. Connect to the POA Network.
