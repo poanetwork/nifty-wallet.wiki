@@ -55,4 +55,4 @@ Currently, Nifty Wallet does NOT have a UI for sending or receiving ERC20 tokens
 
 # Compatibility
 Nifty Wallet works with a variety of applications and plays well with MyEtherWallet (MEW) and MyCrypto. To use with MEW and MyCrypto, follow the MetaMask connection process.  
-_Note: If both MetaMask and Nifty are installed as browser extensions you may experience difficulties accessing both. Be sure you are only logged into Nifty wallet before proceeding. _
+_Note: If both MetaMask and Nifty are installed as browser extensions you may experience difficulties accessing both. Be sure you are only logged into Nifty wallet before proceeding._
