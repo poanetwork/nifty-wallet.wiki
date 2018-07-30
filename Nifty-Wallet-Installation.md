@@ -54,4 +54,5 @@ Please see the [POA Bridge FAQs](https://poanet.zendesk.com/hc/en-us/categories/
 Currently, Nifty Wallet does NOT have a UI for sending or receiving ERC20 tokens like POA20. To send and receive, use in tandem with a browser wallet such as MyEtherWallet / MyCrypto or use a mobile wallet like Trust Wallet.
 
 # Compatibility
-Nifty Wallet works with a variety of applications and plays well with MyEtherWallet and MyCrypto. 
+Nifty Wallet works with a variety of applications and plays well with MyEtherWallet (MEW) and MyCrypto. To use with MEW and MyCrypto, follow the MetaMask connection process.  
+_Note: If both MetaMask and Nifty are installed as browser extensions you may experience difficulties accessing both. Be sure you are only logged into Nifty wallet before proceeding. _
