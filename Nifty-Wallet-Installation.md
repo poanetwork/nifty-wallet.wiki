@@ -36,13 +36,13 @@ _Note: To interact with  POA20 tokens, you will connect to the main Ethereum Net
 To check a balance, be sure the correct network is selected in the Network dropdown (**POA Network** or **POA Sokol Test Network**)
 
 ## POA20 Tokens
-POA20 tokens (see the [POA bridge DApp](https://bridge.poa.net/) can be stored in Nifty Wallet using the same wallet address you use for POA tokens. However, POA20 tokens live on the **Main Ethereum Network** rather than a POA network.  
+POA20 tokens (see the [POA bridge DApp](https://bridge.poa.net/)) can be stored in the Nifty Wallet using the same wallet address you use for POA tokens. However, POA20 tokens live on the **Main Ethereum Network** rather than the POA network.  
 
 To view, you must create the token type in the Nifty Wallet application.
 
 1. Click on the app icon in your browser to open Nifty Wallet and login.
 2. Click on the Network dropdown and select **Main Ethereum Network**.
-3. Click the **Add Token** button in the **Tokens Tab**. <screenshot>
+3. Click the **Add Token** button in the **Tokens Tab**.
 4. Input the following in the **Custom Token Address** and **Click Add**.
    * Token Contract Address: `0x6758b7d441a9739b98552b373703d8d3d14f9e62`
    * Token Symbol: `POA20`
